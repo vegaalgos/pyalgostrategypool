@@ -1,5 +1,5 @@
 # pyalgostrategypool
-Official pool of Algorithmic Trading Strategies powered by the AlgoBulls Platform
+Official pool of Algorithmic Trading Strategies powered by the Vega Algos Platform
 
 
 ### Features
