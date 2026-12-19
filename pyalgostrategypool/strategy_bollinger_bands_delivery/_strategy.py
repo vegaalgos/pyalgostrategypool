@@ -4,8 +4,8 @@
         It dynamically exits positions when price action signals a trend reversal. This strategy is designed for delivery-based trading, managing the first order for each instrument.
 
     Strategy Resources:
-        - strategy specific docs here : https://algobulls.github.io/pyalgotrading/strategies/bollinger_bands/
-        - generalised docs in detail here : https://algobulls.github.io/pyalgotrading/strategies/strategy_guides/common_strategy_guide/
+        - strategy specific docs here : https://vegaalgos.github.io/pyalgotrading/strategies/bollinger_bands/
+        - generalised docs in detail here : https://vegaalgos.github.io/pyalgotrading/strategies/strategy_guides/common_strategy_guide/
 """
 
 import talib

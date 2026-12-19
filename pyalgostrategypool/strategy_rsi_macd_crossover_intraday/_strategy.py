@@ -5,8 +5,8 @@
         This strategy focuses on short-term, intraday positions with a focus on momentum shifts.
 
     Strategy Resources:
-        - strategy specific docs here : https://algobulls.github.io/pyalgotrading/strategies/rsi_macd_crossover/
-        - generalised docs in detail here : https://algobulls.github.io/pyalgotrading/strategies/strategy_guides/common_strategy_guide/
+        - strategy specific docs here : https://vegaalgos.github.io/pyalgotrading/strategies/rsi_macd_crossover/
+        - generalised docs in detail here : https://vegaalgos.github.io/pyalgotrading/strategies/strategy_guides/common_strategy_guide/
 
 """
 

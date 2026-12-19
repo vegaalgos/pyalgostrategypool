@@ -5,8 +5,8 @@
         Positions are exited upon subsequent crossovers, aiming to capitalize on short-term price reversals within the trading session.
 
     Strategy Resources:
-        - strategy specific docs here : https://algobulls.github.io/pyalgotrading/strategies/inverse_ema_scalping/
-        - generalised docs in detail here : https://algobulls.github.io/pyalgotrading/strategies/strategy_guides/common_strategy_guide/
+        - strategy specific docs here : https://vegaalgos.github.io/pyalgotrading/strategies/inverse_ema_scalping/
+        - generalised docs in detail here : https://vegaalgos.github.io/pyalgotrading/strategies/strategy_guides/common_strategy_guide/
 
 """
 

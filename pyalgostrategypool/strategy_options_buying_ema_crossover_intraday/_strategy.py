@@ -5,8 +5,8 @@
         This ensures disciplined risk management and optimized trade execution.
 
     Strategy Resources:
-        - strategy specific docs here : https://algobulls.github.io/pyalgotrading/strategies/ema_crossover/
-        - generalised docs in detail here : https://algobulls.github.io/pyalgotrading/strategies/strategy_guides/common_strategy_guide/
+        - strategy specific docs here : https://vegaalgos.github.io/pyalgotrading/strategies/ema_crossover/
+        - generalised docs in detail here : https://vegaalgos.github.io/pyalgotrading/strategies/strategy_guides/common_strategy_guide/
 """
 
 import talib

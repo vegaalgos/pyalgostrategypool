@@ -5,8 +5,8 @@
         Positions are exited when the opposite crossover signal occurs, indicating a potential reversal.
 
     Strategy Resources:
-        - strategy specific docs here : https://algobulls.github.io/pyalgotrading/strategies/rsi_macd_crossover/
-        - generalised docs in detail here : https://algobulls.github.io/pyalgotrading/strategies/strategy_guides/common_strategy_guide/
+        - strategy specific docs here : https://vegaalgos.github.io/pyalgotrading/strategies/rsi_macd_crossover/
+        - generalised docs in detail here : https://vegaalgos.github.io/pyalgotrading/strategies/strategy_guides/common_strategy_guide/
 
 """
 

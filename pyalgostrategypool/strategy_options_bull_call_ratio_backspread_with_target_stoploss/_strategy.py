@@ -6,8 +6,8 @@ Strategy Description:
    It also allows controlled re-entries when exit conditions are met and bullish conditions reappear.
 
 Strategy Resources:
-   - Strategy-specific docs: https://algobulls.github.io/pyalgotrading/strategies/options_bull_call_spread_with_target_stops_and_reentry/
-   - General strategy guide: https://algobulls.github.io/pyalgotrading/strategies/strategy_guides/common_strategy_guide/
+   - Strategy-specific docs: https://vegaalgos.github.io/pyalgotrading/strategies/options_bull_call_spread_with_target_stops_and_reentry/
+   - General strategy guide: https://vegaalgos.github.io/pyalgotrading/strategies/strategy_guides/common_strategy_guide/
 """
 
 import talib

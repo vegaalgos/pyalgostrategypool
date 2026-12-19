@@ -20,8 +20,8 @@ sys.path.insert(0, os.path.abspath('../../'))
 # -- Project information -----------------------------------------------------
 
 project = 'pyalgostrategypool'
-copyright = '2020, AlgoBulls'
-author = 'Pushpak Dagade'
+copyright = '2020, Pushpak Jainn Dagade'
+author = 'Pushpak Jainn Dagade'
 
 # The full version, including alpha/beta/rc tags
 with open(os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(__file__))), 'VERSION')) as f:
@@ -67,17 +67,17 @@ html_sidebars = {
 html_theme_options = {
     # 'logo': 'logo.svg',       # TODO: Enable this when there is a logo for this package
     # 'touch_icon': 'favicon.svg',  # TODO: Enable this when there is a logo for this package
-    'description' : 'Official pool of Algorithmic Trading Strategies powered by AlgoBulls Platform',
+    'description' : 'Pool of Algorithmic Trading Strategies powered',
     'fixed_sidebar': 'fixed',
     'logo_name': 'true',
     'show_related': 'true',
     'show_relbars': 'true',
 
-    'extra_nav_links': {'pyalgotrading': 'https://github.com/algobulls/pyalgotrading',
-                        'algobulls': 'https://algobulls.com'},
+    'extra_nav_links': {'pyalgotrading': 'https://github.com/vegaalgos/pyalgotrading',
+                        'vegaalgos': 'https://vegaalgos.com'},
     'analytics_id': 'UA-147658856-5',
     'github_button': 'true',
-    'github_user': 'algobulls',
+    'github_user': 'vegaalgos',
     'github_repo': 'pyalgostrategypool',
 }
 

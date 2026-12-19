@@ -6,12 +6,12 @@
 [2025-02-11 16:12:52] (NSE_EQ) Funds available in client's ABVIRTUALBROKER account is : INR '1000000000.00'
 [2025-02-11 16:12:52] 
 ########################################
- INITIALIZING ALGOBULLS CORE (v3.3.0)... 
+ INITIALIZING ALGO CORE (v3.3.0)... 
 ########################################
-[2025-02-11 16:12:52] Welcome ALGOBULLS VIRTUAL USER!
+[2025-02-11 16:12:52] Welcome ALGO VIRTUAL USER!
 [2025-02-11 16:12:52] Reading strategy...
 [2025-02-11 16:12:52] Entering Backtesting mode. Henceforth, all timestamps will be Backtesting timestamps...
-[BT] [2023-01-01 09:15:00,000] [INFO] [tls] STARTING ALGOBULLS CORE...
+[BT] [2023-01-01 09:15:00,000] [INFO] [tls] STARTING ALGO CORE...
 
           #####  #######    #    ######  ####### ### #     #  #####
          #     #    #      # #   #     #    #     #  ##    # #     #
@@ -38,7 +38,7 @@
           #####  ####### #     # #######
 
         --------------------Master Cfg Parameters:--------------------
-        User: ALGOBULLS VIRTUAL USER
+        User: ALGO VIRTUAL USER
         Broker: ABVIRTUALBROKER
         Auto add instruments bucket from positions: False
         Auto add instruments bucket from holdings tplus1: False
@@ -5583,4 +5583,4 @@ HOLDINGS:
 
 
 
-[BT] [2023-03-31 15:30:00,000] [INFO] [tls] [User: ALGOBULLS VIRTUAL USER] Trading session completed
+[BT] [2023-03-31 15:30:00,000] [INFO] [tls] [User: ALGO VIRTUAL USER] Trading session completed

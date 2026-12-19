@@ -7,8 +7,8 @@
        stop-loss protection, price-level breach exits and controlled re-entry logic to actively manage positions before expiration.
 
     Strategy Resources:
-        - Strategy-specific docs: https://algobulls.github.io/pyalgotrading/strategies/options_short_call_butterfly_with_price_exits_and_reentry/
-        - General strategy guide: https://algobulls.github.io/pyalgotrading/strategies/strategy_guides/common_strategy_guide/
+        - Strategy-specific docs: https://vegaalgos.github.io/pyalgotrading/strategies/options_short_call_butterfly_with_price_exits_and_reentry/
+        - General strategy guide: https://vegaalgos.github.io/pyalgotrading/strategies/strategy_guides/common_strategy_guide/
 """
 
 

@@ -47,7 +47,7 @@ setup(
     # This is a one-line description or tagline of what your project does. This
     # corresponds to the "Summary" metadata field:
     # https://packaging.python.org/specifications/core-metadata/#summary
-    description='Official pool of Algorithmic Trading Strategies for the AlgoBulls Platform',  # Optional
+    description='Pool of Algorithmic Trading Strategies',  # Optional
 
     # This is an optional longer description of your project that represents
     # the body of text which users will see when they visit PyPI.
@@ -75,15 +75,15 @@ setup(
     #
     # This field corresponds to the "Home-Page" metadata field:
     # https://packaging.python.org/specifications/core-metadata/#home-page-optional
-    url='https://github.com/algobulls/pyalgostrategypool',  # Optional
+    url='https://github.com/vegaalgos/pyalgostrategypool',  # Optional
 
     # This should be your name or the name of the organization which owns the
     # project.
-    author='Pushpak Dagade',  # Optional
+    author='Pushpak Jainn Dagade',  # Optional
 
     # This should be a valid email address corresponding to the author listed
     # above.
-    author_email='pushpak@algobulls.com',  # Optional
+    author_email='guanidene@gmail.com',  # Optional
 
     # Classifiers help users find your project by categorizing it.
     #
@@ -203,9 +203,9 @@ setup(
     # maintainers, and where to support the project financially. The key is
     # what's used to render the link text on PyPI.
     project_urls={  # Optional
-        'Source': 'https://github.com/algobulls/pyalgostrategypool',
+        'Source': 'https://github.com/vegaalgos/pyalgostrategypool',
         'Documentation': 'https://pyalgostrategypool.readthedocs.io/en/latest/',
-        'Bug Reports': 'https://github.com/algobulls/pyalgostrategypool/issues',
+        'Bug Reports': 'https://github.com/vegaalgos/pyalgostrategypool/issues',
         'Say Thanks!': 'https://saythanks.io/to/guanidene%40gmail.com',
     },
 )

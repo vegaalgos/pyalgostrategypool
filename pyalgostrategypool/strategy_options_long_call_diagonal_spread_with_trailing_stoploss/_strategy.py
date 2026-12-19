@@ -4,8 +4,8 @@ Strategy Description:
    Adds an absolute stop-loss, a trailing stop mechanism, and optional controlled re-entries.
    Exit decisions use spread premium (buy - sell); trailing stop and hard stop are enforced.
 Strategy Resources:
-   - Strategy-specific docs: https://algobulls.github.io/pyalgotrading/strategies/options_bull_call_spread_with_target_stops_and_reentry/
-   - General strategy guide: https://algobulls.github.io/pyalgotrading/strategies/strategy_guides/common_strategy_guide/
+   - Strategy-specific docs: https://vegaalgos.github.io/pyalgotrading/strategies/options_bull_call_spread_with_target_stops_and_reentry/
+   - General strategy guide: https://vegaalgos.github.io/pyalgotrading/strategies/strategy_guides/common_strategy_guide/
 """
 
 
